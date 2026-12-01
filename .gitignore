@@ -1,0 +1,14 @@
+# Local Python environment & editor files
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# macOS & Office temporary files
+.DS_Store
+~$*
+*.tmp
+*.zip
+
+# Temporary student chart exports inside notebooks/
+notebooks/my_counter_story_*.png

@@ -1,0 +1,62 @@
+city,state,holc_id,neighborhood_name,holc_grade,holc_label,mean_summer_temp_f,min_summer_temp_f,max_summer_temp_f,city_mean_summer_temp_f,temp_anomaly_f,toa_mean_temp_f,ndvi_tree_canopy
+Rochester,NY,A1,Shore Front Creece and Rochester,A,Best,88.7708,80.969,96.8867,98.6852,-9.9144,75.2358,0.318885
+Rochester,NY,A10,Brighton,A,Best,91.9473,86.6112,105.2337,98.6852,-6.738,76.4898,0.371357
+Rochester,NY,A11,Meadow Brook Brighton,A,Best,95.3688,84.8919,112.8557,98.6852,-3.3165,78.5664,0.334104
+Rochester,NY,A12,HOLC Zone A12,A,Best,92.7225,87.5758,110.5949,98.6852,-5.9628,77.2071,0.358049
+Rochester,NY,A2,"Boulevard Manor- Maywood, Irondequoit",A,Best,90.2804,82.1322,97.9878,98.6852,-8.4049,76.8407,0.374062
+Rochester,NY,A3,Winona Boulevard Irondequoit,A,Best,93.4691,82.9467,99.6033,98.6852,-5.2161,78.0646,0.364073
+Rochester,NY,A4,Koda Vista Greece,A,Best,101.692,90.7688,113.0165,98.6852,3.0068,83.7003,0.25062
+Rochester,NY,A5,Latona Homesteads Greece,A,Best,91.9242,88.4164,95.6205,98.6852,-6.7611,78.0478,0.381841
+Rochester,NY,A6,East Avenue Rochester,A,Best,95.6618,90.9671,104.9265,98.6852,-3.0235,78.0365,0.313801
+Rochester,NY,A7,Brightondale Rochester,A,Best,93.7734,84.4703,105.1576,98.6852,-4.9118,76.8129,0.325893
+Rochester,NY,A8,East Avenue Brighton and Rochester,A,Best,93.958,85.2777,111.1127,98.6852,-4.7272,77.6958,0.320585
+Rochester,NY,A9,"Ellison Park Hights FErndale, Brighton",A,Best,89.1233,82.3138,102.9835,98.6852,-9.5619,75.0997,0.399613
+Rochester,NY,B1,"Lakeville, Rochester",B,Still Desirable,95.52,88.0475,113.0114,98.6852,-3.1652,79.306,0.324187
+Rochester,NY,B10,"Sibley Tract, Arvine Heights",B,Still Desirable,98.7942,82.6996,106.031,98.6852,0.109,80.666,0.291959
+Rochester,NY,B11,Highland Parkway,B,Still Desirable,94.7477,86.8983,106.316,98.6852,-3.9376,78.0985,0.32177
+Rochester,NY,B12,Highland Park Terrace,B,Still Desirable,96.0099,89.3317,104.6168,98.6852,-2.6753,78.0879,0.322694
+Rochester,NY,B13,"Brighton, Home Acres",B,Still Desirable,94.2956,84.5224,107.6226,98.6852,-4.3896,77.0385,0.331927
+Rochester,NY,B14,"Allen's Creek Road, Brighton",B,Still Desirable,91.2281,85.2161,100.2302,98.6852,-7.4571,76.8171,0.372372
+Rochester,NY,B15,"University Heights Estate, Rochester",B,Still Desirable,101.6665,93.2256,113.0594,98.6852,2.9812,81.7887,0.247233
+Rochester,NY,B16,HOLC Zone B16,B,Still Desirable,91.7915,86.0288,105.6048,98.6852,-6.8937,76.1411,0.361716
+Rochester,NY,B2,Irondequoit,B,Still Desirable,96.6067,81.8198,118.7935,98.6852,-2.0786,80.2531,0.335991
+Rochester,NY,B3,"Avondale-Huntington, Hills, Irondequoit",B,Still Desirable,96.6584,79.0012,117.2822,98.6852,-2.0269,80.0931,0.319175
+Rochester,NY,B4,"Rogers Estates, Irondequoit",B,Still Desirable,98.5727,94.4248,103.5243,98.6852,-0.1125,80.3327,0.318772
+Rochester,NY,B5,Inrondequoit & Rochester,B,Still Desirable,101.2417,89.4818,116.4289,98.6852,2.5564,80.8407,0.259989
+Rochester,NY,B6,Maplewood Park,B,Still Desirable,99.3699,89.1134,113.6961,98.6852,0.6847,80.4774,0.289021
+Rochester,NY,B7,Irondequoit,B,Still Desirable,97.7829,88.6654,114.4221,98.6852,-0.9024,79.8429,0.326267
+Rochester,NY,B8,Brownscroft,B,Still Desirable,93.4646,90.0468,99.0069,98.6852,-5.2207,77.5337,0.345601
+Rochester,NY,B9,Brooklea Gates,B,Still Desirable,99.3828,87.7238,119.8328,98.6852,0.6976,81.5524,0.285832
+Rochester,NY,C1,HOLC Zone C1,C,Definitely Declining,93.7021,81.5524,105.4622,98.6852,-4.9832,78.228,0.331761
+Rochester,NY,C10,HOLC Zone C10,C,Definitely Declining,102.7999,95.8765,115.7674,98.6852,4.1146,82.6891,0.254614
+Rochester,NY,C11,North East Central Rochester,C,Definitely Declining,101.1398,95.5598,108.5575,98.6852,2.4545,81.5454,0.272439
+Rochester,NY,C12,"East Rochester Gates, Greece",C,Definitely Declining,102.3954,84.7992,125.9713,98.6852,3.7101,84.1387,0.227472
+Rochester,NY,C13,HOLC Zone C13,C,Definitely Declining,100.5902,90.8157,111.6826,98.6852,1.905,82.323,0.28118
+Rochester,NY,C14,North East Central,C,Definitely Declining,99.7054,93.9805,118.2818,98.6852,1.0202,81.7581,0.281201
+Rochester,NY,C15,Irondequoit,C,Definitely Declining,98.7355,83.6675,108.38,98.6852,0.0502,81.7611,0.315689
+Rochester,NY,C16,Podunk Town,C,Definitely Declining,103.5854,95.0906,113.9133,98.6852,4.9001,83.4591,0.213782
+Rochester,NY,C17,North Winton,C,Definitely Declining,98.6823,81.233,117.3216,98.6852,-0.0029,80.8388,0.295386
+Rochester,NY,C18,East Avenue Central,C,Definitely Declining,102.1836,91.9534,115.0723,98.6852,3.4984,82.5912,0.236242
+Rochester,NY,C19,Browncroft Extension,C,Definitely Declining,91.8601,83.9387,107.5559,98.6852,-6.8251,77.0965,0.364867
+Rochester,NY,C2,HOLC Zone C2,C,Definitely Declining,90.6693,78.0547,101.5127,98.6852,-8.016,75.3279,0.338173
+Rochester,NY,C20,Genesee,C,Definitely Declining,100.1327,95.2225,120.752,98.6852,1.4474,81.5242,0.273519
+Rochester,NY,C21,South Central,C,Definitely Declining,100.7628,82.7781,110.4263,98.6852,2.0776,82.2784,0.2593
+Rochester,NY,C22,Werner Park,C,Definitely Declining,99.1309,88.5348,108.9265,98.6852,0.4456,82.0786,0.277907
+Rochester,NY,C23,Brighton,C,Definitely Declining,92.9146,86.1615,107.4909,98.6852,-5.7707,77.9673,0.363103
+Rochester,NY,C24,HOLC Zone C24,C,Definitely Declining,97.3243,82.7543,109.4074,98.6852,-1.361,79.4852,0.305796
+Rochester,NY,C25,Corbett's Glen,C,Definitely Declining,92.6211,86.0063,98.9143,98.6852,-6.0641,77.405,0.300962
+Rochester,NY,C26,HOLC Zone C26,C,Definitely Declining,100.0834,90.0894,111.0032,98.6852,1.3981,81.3574,0.265939
+Rochester,NY,C3,"Cottage Grove, Irondequoit",C,Definitely Declining,90.7301,75.8343,105.4221,98.6852,-7.9551,76.9284,0.340823
+Rochester,NY,C4,Greece,C,Definitely Declining,95.5284,83.795,113.3071,98.6852,-3.1568,79.3027,0.332329
+Rochester,NY,C5,Greece,C,Definitely Declining,98.6025,85.5198,108.3329,98.6852,-0.0828,80.6939,0.301095
+Rochester,NY,C6,"Kodak Section, Greece",C,Definitely Declining,103.6281,87.352,126.3496,98.6852,4.9429,83.3977,0.223591
+Rochester,NY,C7,HOLC Zone C7,C,Definitely Declining,102.316,88.8299,119.925,98.6852,3.6307,81.7006,0.24243
+Rochester,NY,C8,HOLC Zone C8,C,Definitely Declining,102.2591,89.5284,117.1761,98.6852,3.5738,82.7444,0.269091
+Rochester,NY,C9,St. Paul Driving Park,C,Definitely Declining,99.8897,89.6861,108.2467,98.6852,1.2044,80.7957,0.275222
+Rochester,NY,D1,Central Section,D,Hazardous,105.1328,97.6241,122.1955,98.6852,6.4476,85.1696,0.240624
+Rochester,NY,D2,Central Section,D,Hazardous,102.0792,94.9624,111.9716,98.6852,3.3939,82.8718,0.250113
+Rochester,NY,D3,HOLC Zone D3,D,Hazardous,102.4598,95.5239,114.2561,98.6852,3.7746,83.1152,0.232163
+Rochester,NY,D4,HOLC Zone D4,D,Hazardous,104.9126,100.2796,114.1407,98.6852,6.2273,85.1835,0.219146
+Rochester,NY,D5,HOLC Zone D5,D,Hazardous,103.2287,92.2803,110.3176,98.6852,4.5434,82.5048,0.229428
+Rochester,NY,D6,South West Central Section,D,Hazardous,101.0467,89.3456,113.9568,98.6852,2.3615,82.7332,0.282178
+Rochester,NY,D7,South Central,D,Hazardous,103.844,97.4549,111.861,98.6852,5.1587,84.4103,0.222674

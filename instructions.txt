@@ -1,0 +1,73 @@
+EDU 498: Culturally-Historically Responsive Literacy Mini-Unit
+"Whose Story Does the Data Tell? Critical Data Storytelling & Counter-Narratives"
+Candidate: Tyler Roesler | Grade 10 Computer Science / Data Science | Fall 2026
+
+========================================================================
+START HERE — SUBMISSION GUIDE
+========================================================================
+
+You do NOT need Python or any programming software installed to review
+this submission. Every graded component opens directly in Microsoft
+Word, PowerPoint, or a standard image/text viewer—and every Python
+notebook is saved with its tables and charts already visible.
+
+1. CORE GRADED DOCUMENTS (Top Level)
+   - EDU498_Mini-Unit_Lesson_Plan.docx
+     Unified 5-day mini-unit plan on the Warner School Lesson Plan
+     Template (RCSD 10th-grade context, Essential Question &
+     Justification, Muhammad's Five Pursuits with APA citations, NYS
+     CS&DF Standards, Differentiation, Assessments, 5-Day Procedures,
+     and Warner Self-Assessment).
+
+   - EDU498_Personal_Reflection.docx
+     Personal reflection on designing the mini-unit, challenges and
+     inspirations, growth with Muhammad's HRL/HILL framework, AI
+     transparency, and equity commitments moving forward.
+
+2. TEACHER SAMPLE ASSIGNMENT (teacher_exemplar/)
+   Models a realistic 10th-grade "Meets Expectations" submission using
+   Option B (Rochester Redlining & Urban Heat):
+   - Before_Surface_Rochester_Heat.png
+   - After_CounterStory_Heat_Anomaly.png
+   - After_CounterStory_Tree_Canopy.png
+   - Exemplar_Caption_and_Notes.md (bilingual caption, methodology &
+     omissions note, and teacher empathy/pacing note)
+   - Exemplar_Notebook.ipynb (interactive Python notebook, pre-run with
+     all tables and charts saved inline)
+
+3. CLASSROOM MATERIALS & SUPPORTING RESOURCES
+   - slides/EDU498_5Day_Lecture_Slides.pptx (17 bilingual slides with
+     embedded speaker notes; <= 15 min/day of lecture)
+   - assessments/ (bilingual 20-pt Summative_Rubric.docx + daily
+     formative checkpoints and Teacher_Days3_4_Conference_Log.docx)
+   - narrative_cards/ (6 bilingual EN/ES 2-page handouts)
+   - notebooks/ & datasets/ (6 pre-run Python/Jupyter notebooks +
+     verified public CSV datasets)
+
+========================================================================
+OPTIONAL: VIEW OR RUN ANY NOTEBOOK IN YOUR BROWSER (NO INSTALL NEEDED)
+========================================================================
+
+All notebooks automatically fetch their datasets from GitHub if local
+CSV files aren't present, so you never have to upload CSV files.
+
+Option 1 — Just View Rendered Notebooks Online (Easiest, 1 Click):
+  Open https://github.com/Troesler95/edu498-mini-unit and click any
+  .ipynb file inside teacher_exemplar/ or notebooks/. GitHub displays
+  the bilingual instructions, Python code, tables, and charts directly
+  in your browser.
+
+Option 2 — Run Interactively in Try JupyterLab (No Login Required):
+  1. Open: https://jupyter.org/try-jupyter/lab/
+  2. Drag and drop ANY single notebook (.ipynb) from this folder into
+     the left-hand file sidebar. (No CSV upload needed—the notebook
+     downloads its dataset automatically.)
+  3. Double-click the notebook to open it. If asked to "Select Kernel",
+     choose "Python (Pyodide)" and click Select.
+  4. In the top menu bar, click:  Run -> Run All Cells
+
+Option 3 — One-Click Run in Google Colab (If Signed Into Google):
+  - Teacher Exemplar (Option B):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/teacher_exemplar/Exemplar_Notebook.ipynb
+  - Day 1 Anchor (W.E.B. Du Bois 1900):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_Anchor_DuBois_1900.ipynb
