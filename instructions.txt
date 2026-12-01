@@ -45,29 +45,32 @@ notebook is saved with its tables and charts already visible.
      verified public CSV datasets)
 
 ========================================================================
-OPTIONAL: VIEW OR RUN ANY NOTEBOOK IN YOUR BROWSER (NO INSTALL NEEDED)
+OPTIONAL: RUN OR VIEW ANY NOTEBOOK IN YOUR BROWSER (NO INSTALL NEEDED)
 ========================================================================
 
-All notebooks automatically fetch their datasets from GitHub if local
-CSV files aren't present, so you never have to upload CSV files.
+Option 1 — Run Any Notebook in Google Colab (Recommended, 1 Click):
+  Click any link below to open the notebook in Google Colab (signed into
+  any Google account), then click Runtime -> Run all in the top menu.
+  Each notebook automatically loads its dataset—no installs or CSV
+  uploads needed:
 
-Option 1 — Just View Rendered Notebooks Online (Easiest, 1 Click):
+  - Teacher Exemplar (Option B — Rochester Redlining & Heat):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/teacher_exemplar/Exemplar_Notebook.ipynb
+  - Day 1 Anchor (W.E.B. Du Bois 1900 Data Portraits):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_Anchor_DuBois_1900.ipynb
+  - Option A (Hip-Hop Lyrics & Genre Comparisons):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_A_HipHop_Lyrics.ipynb
+  - Option B (Rochester Redlining & Urban Heat):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_B_Rochester_Redlining_Heat.ipynb
+  - Option C (Global Renewable Energy Leaders):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_C_Global_Renewable_Energy.ipynb
+  - Option D (World Happiness & Daily Joy):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_D_World_Happiness_Joy.ipynb
+  - Option E (HBCU Vitality & Enrollment Trends):
+    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_E_HBCU_Vitality.ipynb
+
+Option 2 — Just View Rendered Notebooks Online (No Login Needed):
   Open https://github.com/Troesler95/edu498-mini-unit and click any
   .ipynb file inside teacher_exemplar/ or notebooks/. GitHub displays
-  the bilingual instructions, Python code, tables, and charts directly
-  in your browser.
-
-Option 2 — Run Interactively in Try JupyterLab (No Login Required):
-  1. Open: https://jupyter.org/try-jupyter/lab/
-  2. Drag and drop ANY single notebook (.ipynb) from this folder into
-     the left-hand file sidebar. (No CSV upload needed—the notebook
-     downloads its dataset automatically.)
-  3. Double-click the notebook to open it. If asked to "Select Kernel",
-     choose "Python (Pyodide)" and click Select.
-  4. In the top menu bar, click:  Run -> Run All Cells
-
-Option 3 — One-Click Run in Google Colab (If Signed Into Google):
-  - Teacher Exemplar (Option B):
-    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/teacher_exemplar/Exemplar_Notebook.ipynb
-  - Day 1 Anchor (W.E.B. Du Bois 1900):
-    https://colab.research.google.com/github/Troesler95/edu498-mini-unit/blob/main/notebooks/Starter_Anchor_DuBois_1900.ipynb
+  the bilingual instructions, Python code, tables, and pre-run charts
+  directly in your browser.
